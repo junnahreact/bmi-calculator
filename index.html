@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="h-dvh bg-slate-200 flex justify-center items-center">
+    <div class="bmi w-96 h-74 rounded-lg bg-white shadow-lg p-5 flex flex-col gap-4 justify-center">
+        <h1 class="text-2xl text-center">BMI calculator</h1>
+        <p class="error"></p>
+        <input type="text" class="height w-full py-1 px-5 border outline-none" placeholder="Enter your height (inch)">
+        <input type="text" class="weight w-full py-1 px-5 border outline-none" placeholder="Enter your weight (KG)">
+        <button class="py-2 bg-blue-500 rounded-md shadow-sm">Submit</button>
+
+        <p class="result underweight text-center text-2xl text-red-700 font-bold py-1 rounded-md"></p>
+        <p class="result healthy text-center text-2xl text-green-700 font-bold py-1 rounded-md"></p>
+        <p class="result overweight text-center text-2xl text-orange-700 font-bold py-1 rounded-md"></p>
+        <p class="result obese text-center text-2xl text-red-700 font-bold py-1 rounded-md"></p>
+        <p class="mage text-center text-3xl font-bold"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
